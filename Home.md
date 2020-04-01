@@ -52,6 +52,6 @@ Github accounts
 Computer/ Laptop with atleast 4GB RAM (Recommended)
 Don't worry if you don't know what these things are till now. You'll get detailed instructions before the start of each tutorial and will get instructions on how to install them.
 
-### 4. I've never done ML before, can I still do this project?
+### 4. I've never done ML before, can I still do this project? ***
 
 For those of you who do not have any prior Machine Learning experience, we urge you to complete the WL Winter Project first. Complete all the assignments given there, push your code to your branch on that repo and keep on asking your mentors help whenever you need it. Once you're done with the ML Winter Project course, you can start this summer project. The link to the Winter Project repo is [here](https://github.com/whopriyam/IECSE-ML-Winter-19)
