@@ -54,9 +54,10 @@ And to compute the above gradient, we need to perform backprop.
 ### Back Propagation
 Back propagation is basically the process of sending the computed loss backwards through the computation graph in order to compute the gradients in each stage.
 
-**Note**: dx implies $\frac{\partial J}{\partial x}$
+**Note**: dx implies <br>![](https://github.com/whopriyam/IECSE-ML-SUMMER-PROJECT/blob/master/images%20for%20wiki/im5.png?raw=true)
 
 ![enter image description here](https://lh3.googleusercontent.com/proxy/ZUU4JzmpJk_E81A42LO9PQPoeYs2Fhc8T8fdHUZGlQItwUPelIlYFMDm_t3VbiOTZFpMjl13GN4h6GkGwFFFrkeD4ppDVbPeo3DKWis493sO)
+<br>
 Here are the formulas for computing the gradients: 
 <br>
 ![enter image description here](https://github.com/whopriyam/IECSE-ML-SUMMER-PROJECT/blob/master/images%20for%20wiki/im4.png?raw=true)
