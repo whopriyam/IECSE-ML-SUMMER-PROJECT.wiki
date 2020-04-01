@@ -3,4 +3,6 @@ We hope you guys have gone through the documentation provided in the wiki and th
 Course 1: https://www.coursera.org/learn/neural-networks-deep-learning/home/welcome
 
 Course 2: https://www.coursera.org/learn/deep-neural-network/home/welcome
+
+
 Once you're done with the videos, complete the assignments given in the course. Copy the code for each assignment in a separate ipynb file and push it to your branch on the repo. **Do not push to master.**
