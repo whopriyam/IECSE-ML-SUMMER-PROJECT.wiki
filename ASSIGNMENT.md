@@ -5,4 +5,8 @@ Course 1: https://www.coursera.org/learn/neural-networks-deep-learning/home/welc
 Course 2: https://www.coursera.org/learn/deep-neural-network/home/welcome
 
 
+Course 1 discusses the basics of Neural Networks in details and familiarises you with topics such as Backpropagation, Activation Functions, Logistic Regression and Shallow Neural Networks.
+
+Course 2 discusses topics such as hyperparameters, optimisation and regularisation which help you increase the accuracy of your neural network model and improve them.
+
 Once you're done with the videos, complete the assignments given in the course. Copy the code for each assignment in a separate ipynb file and push it to your branch on the repo. **Do not push to master.**
