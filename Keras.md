@@ -64,7 +64,7 @@ history = model.fit(X_train,Y_train,batch_size=batch_size,epochs=epochs,verbose=
 Here,we choosing our batch size and the number of epochs for training our model.
 
 ## Conclusion 
-Concluding this wiki, we have given you a basic overview of how the flow of making a neural network using Keras. However, making a model includes data loading and pre-processing as well. Working on this only comes with practice and experience.
+Concluding this wiki, we have given you a basic overview on the flow of making a neural network using Keras. However, making a model includes data loading and pre-processing as well. Working on this only comes with practice and experience.
 
 Here is some more reading that you can do
 https://victorzhou.com/blog/keras-neural-network-tutorial/
