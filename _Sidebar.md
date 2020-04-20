@@ -5,3 +5,4 @@
 * [Activation Functions](https://github.com/whopriyam/IECSE-ML-SUMMER-PROJECT/wiki/ACTIVATION-FUNCTIONS)
 * [Keras](https://github.com/whopriyam/IECSE-ML-SUMMER-PROJECT/wiki/Keras)
 * [Assignment](https://github.com/whopriyam/IECSE-ML-SUMMER-PROJECT/wiki/ASSIGNMENT)
+* [Computer Vision](https://github.com/whopriyam/IECSE-ML-SUMMER-PROJECT/wiki/Computer-Vision)
